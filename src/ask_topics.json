@@ -1,0 +1,126 @@
+{
+  "pages": {
+    "overview": {
+      "topic": "overview",
+      "suggestions": [
+        "Where are we leaking growth and margin across the group, and what should we fix first?",
+        "Which entity is growing fastest, and which is falling behind?"
+      ]
+    },
+    "revenue": {
+      "topic": "revenue",
+      "suggestions": [
+        "How is revenue split by channel and entity, and how is it trending?",
+        "Which industries drive our revenue?"
+      ]
+    },
+    "bookings": {
+      "topic": "bookings",
+      "suggestions": [
+        "Which product groups and entities drive bookings this year?",
+        "Where is the order backlog building up?"
+      ]
+    },
+    "pipeline": {
+      "topic": "pipeline",
+      "suggestions": [
+        "Which entity has the thinnest pipeline against its Q1 2027 plan?",
+        "Which open opportunities should leadership review first?"
+      ]
+    },
+    "forecast": {
+      "topic": "forecast",
+      "suggestions": [
+        "Which entity's Q4 2026 forecast is out of line with its order run-rate?",
+        "Are we tracking to the 2026 budget, by entity?"
+      ]
+    },
+    "funnel": {
+      "topic": "funnel",
+      "suggestions": [
+        "Which marketing channels convert leads best?",
+        "Where does the funnel leak most, from lead to won deal?"
+      ]
+    },
+    "campaigns": {
+      "topic": "campaigns",
+      "suggestions": [
+        "Which campaigns paid back their budget, and which did not?",
+        "Where should we move marketing spend next year?"
+      ]
+    },
+    "quotes": {
+      "topic": "quotes",
+      "suggestions": [
+        "Why do compressor quotes convert so badly?",
+        "Which product groups have the most expired quotes?"
+      ]
+    },
+    "pricing": {
+      "topic": "pricing",
+      "suggestions": [
+        "Where are manual discounts out of line, by entity and product group?",
+        "How much margin would we recover by bringing DE01 valve discounts to the group norm?"
+      ]
+    },
+    "margin": {
+      "topic": "margin",
+      "suggestions": [
+        "Which product groups and customers carry the lowest gross margin?",
+        "How does margin differ by channel?"
+      ]
+    },
+    "reps": {
+      "topic": "reps",
+      "suggestions": [
+        "Which reps are ahead of quota, and how much do they discount to get there?",
+        "Is Lukas Becker's win rate bought with discounts?"
+      ]
+    },
+    "customers": {
+      "topic": "customers",
+      "suggestions": [
+        "Which customers are at risk of churning, and how much revenue have we lost?",
+        "Who are our fastest-growing customers?"
+      ]
+    },
+    "products": {
+      "topic": "products",
+      "suggestions": [
+        "What are our best-selling products, and what margin do they earn?",
+        "How concentrated is revenue in the top products?"
+      ]
+    },
+    "commerce": {
+      "topic": "commerce",
+      "suggestions": [
+        "How many online orders never made it into SAP, and what is the value?",
+        "Which storefront has the most orders missing in SAP?"
+      ]
+    },
+    "crm-coverage": {
+      "topic": "crm-coverage",
+      "suggestions": [
+        "How much of our SAP revenue is invisible in Salesforce, by entity?",
+        "Why is BR01's CRM coverage so low?"
+      ]
+    },
+    "data-sources": {
+      "topic": "sources",
+      "suggestions": [
+        "Which sources feed this app and what can each supply?",
+        "What do we lose when SAP is read from BDC instead of S/4HANA?"
+      ]
+    }
+  },
+  "askCortexPage": {
+    "topic": "general",
+    "suggestions": [
+      "Where are we leaking growth and margin across the group, and what should sales leadership fix first?",
+      "Compare DE01's discount rate on control valves with the rest of the group.",
+      "Which reps have the highest win rate, and what discount do they give?",
+      "Which customers had the biggest revenue decline year on year?",
+      "How much of the Q4 2026 forecast is backed by the order run-rate, by entity?"
+    ]
+  }
+}
